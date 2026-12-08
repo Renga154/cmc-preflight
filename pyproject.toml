@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cmc-brief"
+version = "0.1.0"
+description = "CMC Brief Agent — a CoinMarketCap-powered market anomaly & briefing agent (Build with CMC: API Hackathon Round 2, AI Agents and Automation track)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+cmc-brief = "cmc_brief.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

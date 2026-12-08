@@ -1,0 +1,62 @@
+{
+  "data": {
+    "30171": {
+      "id": 30171,
+      "name": "Ethena",
+      "symbol": "ENA",
+      "category": "token",
+      "slug": "ethena",
+      "subreddit": "",
+      "notice": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "YZi Labs Portfolio",
+        "OKX Ventures Portfolio",
+        "CMC Crypto Yearbook 2024-25",
+        "World Liberty Financial Portfolio",
+        "Binance Ecosystem",
+        "Binance Listing",
+        "Amber Group Portfolio"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY"
+      ],
+      "twitter_username": "ethena_labs",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x57e114B691Db790C35207b2e685D4A43181e6061",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 1479139274,
+      "self_reported_market_cap": 161880384.09274343,
+      "infinite_supply": false
+    }
+  },
+  "status": {
+    "timestamp": "2026-12-08T23:55:16.849Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 8,
+    "credit_count": 1,
+    "notice": null
+  }
+}

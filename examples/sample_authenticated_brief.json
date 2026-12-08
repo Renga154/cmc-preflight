@@ -1,0 +1,497 @@
+{
+  "gate": {
+    "verdict": "HALT_RISK",
+    "max_position_scale": 0.0,
+    "reasons": [
+      "Fear & Greed at 3 (Extreme fear) \u2014 extreme sentiment",
+      "Fear & Greed <= 5: capitulation-grade fear",
+      "8 assets with severe anomalies (per-mode severe threshold) \u2014 broad dislocation",
+      "Extreme fear combined with a severe single-asset move (per-mode fear+severe threshold)"
+    ],
+    "reason_codes": [
+      "EXTREME_SENTIMENT",
+      "CAPITULATION_FEAR",
+      "BROAD_DISLOCATION",
+      "FEAR_PLUS_SEVERE_MOVE"
+    ],
+    "scope": "agent_preflight_for_brief_use",
+    "policy_version": "gate-v1.2",
+    "next_action": "pause: do not act on this brief; route to human review"
+  },
+  "anomalies": [
+    {
+      "symbol": "ENA",
+      "name": "Ethena",
+      "kind": "price_move_24h",
+      "score": 12.185013193734017,
+      "detail": "24h change +23.99% \u2014 robust z +11.7 vs top-100 universe (median/MAD); also momentum_1h z=-3.5",
+      "asset_id": 30171,
+      "scoring_mode": "z",
+      "receipt_id": "A-001",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "price_move_24h: |robust z| >= 3.0 (z=+11.69, score = max|z| + 0.5 x 1 agreeing measure(s))",
+      "inputs": {
+        "percent_change_24h": 23.991169698183,
+        "percent_change_1h": -1.219049025069,
+        "z": {
+          "price_move_24h": 11.685,
+          "momentum_1h": -3.453
+        },
+        "baseline": {
+          "price_move_24h": {
+            "median": -0.236742,
+            "scale": 2.073418,
+            "n": 94
+          },
+          "momentum_1h": {
+            "median": -0.26983,
+            "scale": 0.274918,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "STRK",
+      "name": "Starknet",
+      "kind": "trend_move_7d",
+      "score": 10.401240008120226,
+      "detail": "7d change +77.79% \u2014 robust z +9.9 vs top-100 universe (median/MAD); also price_move_24h z=-4.0",
+      "asset_id": 22691,
+      "scoring_mode": "z",
+      "receipt_id": "A-002",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "trend_move_7d: |robust z| >= 3.0 (z=+9.90, score = max|z| + 0.5 x 1 agreeing measure(s))",
+      "inputs": {
+        "percent_change_7d": 77.785702910261,
+        "percent_change_24h": -8.612508296275,
+        "z": {
+          "trend_move_7d": 9.901,
+          "price_move_24h": -4.04
+        },
+        "baseline": {
+          "trend_move_7d": {
+            "median": -13.30338,
+            "scale": 9.199765,
+            "n": 94
+          },
+          "price_move_24h": {
+            "median": -0.236742,
+            "scale": 2.073418,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "BSV",
+      "name": "Bitcoin SV",
+      "kind": "price_move_24h",
+      "score": 7.1832695729971485,
+      "detail": "24h change +13.62% \u2014 robust z +6.7 vs top-100 universe (median/MAD); also momentum_1h z=+4.5",
+      "asset_id": 3602,
+      "scoring_mode": "z",
+      "receipt_id": "A-003",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "price_move_24h: |robust z| >= 3.0 (z=+6.68, score = max|z| + 0.5 x 1 agreeing measure(s))",
+      "inputs": {
+        "percent_change_24h": 13.620466663569,
+        "percent_change_1h": 0.975186324015,
+        "z": {
+          "price_move_24h": 6.683,
+          "momentum_1h": 4.529
+        },
+        "baseline": {
+          "price_move_24h": {
+            "median": -0.236742,
+            "scale": 2.073418,
+            "n": 94
+          },
+          "momentum_1h": {
+            "median": -0.26983,
+            "scale": 0.274918,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "kind": "price_move_24h",
+      "score": 7.0086369730426785,
+      "detail": "24h change -12.70% \u2014 robust z -6.0 vs top-100 universe (median/MAD); also momentum_1h z=-4.0, trend_move_7d z=+3.7",
+      "asset_id": 4030,
+      "scoring_mode": "z",
+      "receipt_id": "A-004",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "price_move_24h: |robust z| >= 3.0 (z=-6.01, score = max|z| + 0.5 x 2 agreeing measure(s))",
+      "inputs": {
+        "percent_change_24h": -12.695155190048,
+        "percent_change_1h": -1.358201367159,
+        "percent_change_7d": 21.096137047418,
+        "z": {
+          "price_move_24h": -6.009,
+          "momentum_1h": -3.959,
+          "trend_move_7d": 3.739
+        },
+        "baseline": {
+          "price_move_24h": {
+            "median": -0.236742,
+            "scale": 2.073418,
+            "n": 94
+          },
+          "momentum_1h": {
+            "median": -0.26983,
+            "scale": 0.274918,
+            "n": 94
+          },
+          "trend_move_7d": {
+            "median": -13.30338,
+            "scale": 9.199765,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "kind": "trend_move_7d",
+      "score": 6.509061564899461,
+      "detail": "7d change +46.58% \u2014 robust z +6.5 vs top-100 universe (median/MAD)",
+      "asset_id": 38849,
+      "scoring_mode": "z",
+      "receipt_id": "A-005",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "trend_move_7d: |robust z| >= 3.0 (z=+6.51, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "percent_change_7d": 46.578457834931,
+        "z": {
+          "trend_move_7d": 6.509
+        },
+        "baseline": {
+          "trend_move_7d": {
+            "median": -13.30338,
+            "scale": 9.199765,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "LEO",
+      "name": "UNUS SED LEO",
+      "kind": "volume_intensity",
+      "score": 5.775367806225629,
+      "detail": "24h volume/market-cap ratio 0.00 (vol $948,719 vs mcap $8,363,687,408) \u2014 robust z -5.8 vs top-100 universe (median/MAD)",
+      "asset_id": 3957,
+      "scoring_mode": "z",
+      "receipt_id": "A-006",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "volume_intensity: |robust z| >= 3.0 (z=-5.78, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "log10(volume_24h/market_cap)": -3.9452601220296746,
+        "z": {
+          "volume_intensity": -5.775
+        },
+        "baseline": {
+          "volume_intensity": {
+            "median": -1.306985,
+            "scale": 0.456815,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "XMR",
+      "name": "Monero",
+      "kind": "price_move_24h",
+      "score": 4.664645298137685,
+      "detail": "24h change +9.44% \u2014 robust z +4.7 vs top-100 universe (median/MAD)",
+      "asset_id": 328,
+      "scoring_mode": "z",
+      "receipt_id": "A-007",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "price_move_24h: |robust z| >= 3.0 (z=+4.66, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "percent_change_24h": 9.435015652798,
+        "z": {
+          "price_move_24h": 4.665
+        },
+        "baseline": {
+          "price_move_24h": {
+            "median": -0.236742,
+            "scale": 2.073418,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "LIT",
+      "name": "Lighter",
+      "kind": "momentum_1h",
+      "score": 4.427323813288593,
+      "detail": "1h change +0.95% \u2014 robust z +4.4 vs top-100 universe (median/MAD)",
+      "asset_id": 39125,
+      "scoring_mode": "z",
+      "receipt_id": "A-008",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "momentum_1h: |robust z| >= 3.0 (z=+4.43, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "percent_change_1h": 0.947319381872,
+        "z": {
+          "momentum_1h": 4.427
+        },
+        "baseline": {
+          "momentum_1h": {
+            "median": -0.26983,
+            "scale": 0.274918,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "AERO",
+      "name": "Aero",
+      "kind": "momentum_1h",
+      "score": 3.782966375500092,
+      "detail": "1h change -1.31% \u2014 robust z -3.8 vs top-100 universe (median/MAD)",
+      "asset_id": 29270,
+      "scoring_mode": "z",
+      "receipt_id": "A-009",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "momentum_1h: |robust z| >= 3.0 (z=-3.78, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "percent_change_1h": -1.30983433216,
+        "z": {
+          "momentum_1h": -3.783
+        },
+        "baseline": {
+          "momentum_1h": {
+            "median": -0.26983,
+            "scale": 0.274918,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "M",
+      "name": "MemeCore",
+      "kind": "volume_intensity",
+      "score": 3.329534565834319,
+      "detail": "24h volume/market-cap ratio 0.00 (vol $2,172,701 vs mcap $1,462,064,972) \u2014 robust z -3.3 vs top-100 universe (median/MAD)",
+      "asset_id": 35491,
+      "scoring_mode": "z",
+      "receipt_id": "A-010",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "volume_intensity: |robust z| >= 3.0 (z=-3.33, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "log10(volume_24h/market_cap)": -2.8279667733484377,
+        "z": {
+          "volume_intensity": -3.33
+        },
+        "baseline": {
+          "volume_intensity": {
+            "median": -1.306985,
+            "scale": 0.456815,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "CC",
+      "name": "Canton",
+      "kind": "momentum_1h",
+      "score": 3.3110589731826594,
+      "detail": "1h change -1.18% \u2014 robust z -3.3 vs top-100 universe (median/MAD)",
+      "asset_id": 37263,
+      "scoring_mode": "z",
+      "receipt_id": "A-011",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "momentum_1h: |robust z| >= 3.0 (z=-3.31, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "percent_change_1h": -1.180098656401,
+        "z": {
+          "momentum_1h": -3.311
+        },
+        "baseline": {
+          "momentum_1h": {
+            "median": -0.26983,
+            "scale": 0.274918,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "TRUMP",
+      "name": "OFFICIAL TRUMP",
+      "kind": "volume_intensity",
+      "score": 3.1672153841827635,
+      "detail": "24h volume/market-cap ratio 1.38 (vol $309,308,414 vs mcap $224,153,529) \u2014 robust z +3.2 vs top-100 universe (median/MAD)",
+      "asset_id": 35336,
+      "scoring_mode": "z",
+      "receipt_id": "A-012",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "volume_intensity: |robust z| >= 3.0 (z=+3.17, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "log10(volume_24h/market_cap)": 0.1398461532752556,
+        "z": {
+          "volume_intensity": 3.167
+        },
+        "baseline": {
+          "volume_intensity": {
+            "median": -1.306985,
+            "scale": 0.456815,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "ZRO",
+      "name": "LayerZero",
+      "kind": "trend_move_7d",
+      "score": 3.160275615902431,
+      "detail": "7d change -42.38% \u2014 robust z -3.2 vs top-100 universe (median/MAD)",
+      "asset_id": 26997,
+      "scoring_mode": "z",
+      "receipt_id": "A-013",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "trend_move_7d: |robust z| >= 3.0 (z=-3.16, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "percent_change_7d": -42.377173529432,
+        "z": {
+          "trend_move_7d": -3.16
+        },
+        "baseline": {
+          "trend_move_7d": {
+            "median": -13.30338,
+            "scale": 9.199765,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "STABLE",
+      "name": "Stable",
+      "kind": "price_move_24h",
+      "score": 3.026535553601624,
+      "detail": "24h change +6.04% \u2014 robust z +3.0 vs top-100 universe (median/MAD)",
+      "asset_id": 38892,
+      "scoring_mode": "z",
+      "receipt_id": "A-014",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "price_move_24h: |robust z| >= 3.0 (z=+3.03, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "percent_change_24h": 6.038530149571,
+        "z": {
+          "price_move_24h": 3.027
+        },
+        "baseline": {
+          "price_move_24h": {
+            "median": -0.236742,
+            "scale": 2.073418,
+            "n": 94
+          }
+        }
+      }
+    },
+    {
+      "symbol": "CRO",
+      "name": "Cronos",
+      "kind": "volume_intensity",
+      "score": 3.006684906132848,
+      "detail": "24h volume/market-cap ratio 0.00 (vol $3,770,133 vs mcap $1,806,512,059) \u2014 robust z -3.0 vs top-100 universe (median/MAD)",
+      "asset_id": 3635,
+      "scoring_mode": "z",
+      "receipt_id": "A-015",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "as_of": "2026-12-08T23:54:56.996Z",
+      "rule": "volume_intensity: |robust z| >= 3.0 (z=-3.01, score = max|z| + 0.5 x 0 agreeing measure(s))",
+      "inputs": {
+        "log10(volume_24h/market_cap)": -2.680484201171627,
+        "z": {
+          "volume_intensity": -3.007
+        },
+        "baseline": {
+          "volume_intensity": {
+            "median": -1.306985,
+            "scale": 0.456815,
+            "n": 94
+          }
+        }
+      }
+    }
+  ],
+  "escalation": {
+    "status": "no_notice",
+    "symbol": "ENA",
+    "receipt_id": "A-001",
+    "notice": "",
+    "detail": "No CMC notice on ENA (aux=notice checked)."
+  },
+  "evidence": [
+    {
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "url": "REPLAY:///home/hatch/workspace/goals/ai-make-fun/cmc-build/examples/record_authenticated/listings.json",
+      "timestamp": "2026-12-08T23:54:56.996Z",
+      "credit_count": 1,
+      "elapsed": 34,
+      "sha256": "f1f1e11e6b469e567a4688f232a99cc17cfea10d94b262d3c1f65e9e0a27c524",
+      "mock": false,
+      "snippet": "[{\"id\": 1, \"name\": \"Bitcoin\", \"symbol\": \"BTC\", \"slug\": \"bitcoin\", \"infinite_supply\": false, \"circulating_supply\": 20119925, \"total_supply\": 20119925, \"max_supply\": 21000000, \"date_added\": \"2010-07-13T"
+    },
+    {
+      "endpoint": "/v1/global-metrics/quotes/latest",
+      "url": "REPLAY:///home/hatch/workspace/goals/ai-make-fun/cmc-build/examples/record_authenticated/global_metrics.json",
+      "timestamp": "2026-12-08T23:54:58.452Z",
+      "credit_count": 1,
+      "elapsed": 21,
+      "sha256": "42c844cdd9ce46c96185bbdc981d698bbe8ed5fabba78531b336a8372cb5aae0",
+      "mock": false,
+      "snippet": "{\"quote\": {\"USD\": {\"total_market_cap\": 1717146094136.0195, \"total_volume_24h\": 64411940074.26, \"total_volume_24h_reported\": 496150059488.61, \"altcoin_volume_24h\": 36659242706.41279, \"altcoin_volume_24"
+    },
+    {
+      "endpoint": "/v3/fear-and-greed/latest",
+      "url": "REPLAY:///home/hatch/workspace/goals/ai-make-fun/cmc-build/examples/record_authenticated/fear_and_greed.json",
+      "timestamp": "2026-12-08T23:54:59.694Z",
+      "credit_count": 1,
+      "elapsed": 5,
+      "sha256": "0f32d82f60e107e79d64832d8bcbf353c26dbcdb7b83fa0a19c84ad00db0e74f",
+      "mock": false,
+      "snippet": "{\"value\": 3, \"update_time\": \"2026-12-08T23:53:10.742Z\", \"value_classification\": \"Extreme fear\"}"
+    },
+    {
+      "endpoint": "/v2/cryptocurrency/info",
+      "url": "https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=30171&aux=notice",
+      "timestamp": "2026-12-08T23:55:16.849Z",
+      "credit_count": 1,
+      "elapsed": 8,
+      "sha256": "73ce62a01e80a20cd2e8b533de651eb40ad0bec22e9582beab5e78169182a4bf",
+      "mock": false,
+      "snippet": "{\"id\": 30171, \"name\": \"Ethena\", \"symbol\": \"ENA\", \"category\": \"token\", \"slug\": \"ethena\", \"subreddit\": \"\", \"notice\": \"\", \"tag-names\": [\"DeFi\", \"Ethereum Ecosystem\", \"YZi Labs Portfolio\", \"OKX Ventures P"
+    }
+  ]
+}

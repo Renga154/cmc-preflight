@@ -1,0 +1,32 @@
+[
+  {
+    "endpoint": "/v1/cryptocurrency/listings/latest",
+    "url": "https://pro-api.coinmarketcap.com/v1/cryptocurrency/listings/latest?start=1&limit=100&convert=USD&sort=market_cap&cryptocurrency_type=all",
+    "timestamp": "2026-12-08T23:54:56.996Z",
+    "credit_count": 1,
+    "elapsed": 34,
+    "sha256": "f1f1e11e6b469e567a4688f232a99cc17cfea10d94b262d3c1f65e9e0a27c524",
+    "mock": false,
+    "snippet": "[{\"id\": 1, \"name\": \"Bitcoin\", \"symbol\": \"BTC\", \"slug\": \"bitcoin\", \"infinite_supply\": false, \"circulating_supply\": 20119925, \"total_supply\": 20119925, \"max_supply\": 21000000, \"date_added\": \"2010-07-13T"
+  },
+  {
+    "endpoint": "/v1/global-metrics/quotes/latest",
+    "url": "https://pro-api.coinmarketcap.com/v1/global-metrics/quotes/latest?convert=USD",
+    "timestamp": "2026-12-08T23:54:58.452Z",
+    "credit_count": 1,
+    "elapsed": 21,
+    "sha256": "42c844cdd9ce46c96185bbdc981d698bbe8ed5fabba78531b336a8372cb5aae0",
+    "mock": false,
+    "snippet": "{\"quote\": {\"USD\": {\"total_market_cap\": 1717146094136.0195, \"total_volume_24h\": 64411940074.26, \"total_volume_24h_reported\": 496150059488.61, \"altcoin_volume_24h\": 36659242706.41279, \"altcoin_volume_24"
+  },
+  {
+    "endpoint": "/v3/fear-and-greed/latest",
+    "url": "https://pro-api.coinmarketcap.com/v3/fear-and-greed/latest?",
+    "timestamp": "2026-12-08T23:54:59.694Z",
+    "credit_count": 1,
+    "elapsed": 5,
+    "sha256": "0f32d82f60e107e79d64832d8bcbf353c26dbcdb7b83fa0a19c84ad00db0e74f",
+    "mock": false,
+    "snippet": "{\"value\": 3, \"update_time\": \"2026-12-08T23:53:10.742Z\", \"value_classification\": \"Extreme fear\"}"
+  }
+]

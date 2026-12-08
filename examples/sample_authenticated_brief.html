@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CMC Preflight — Market Brief</title>
+<style>
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:860px;
+margin:2rem auto;padding:0 1rem;color:#1a1d21;line-height:1.5}
+h1{font-size:1.5rem} h2{font-size:1.1rem;margin-top:1.8rem}
+.banner{border-radius:8px;padding:.8rem 1rem;font-weight:600}
+.mock{background:#fdecea;border:1px solid #d33;color:#7a1610}
+.live{background:#e8f5e9;border:1px solid #2e7d32;color:#1b4d1e}
+.gate{border-radius:8px;padding:.8rem 1rem;margin-top:1rem}
+.ALLOW{background:#e8f5e9;border:1px solid #2e7d32}
+.CAUTION{background:#fff8e1;border:1px solid #f9a825}
+.HALT_RISK{background:#fdecea;border:1px solid #d33}
+.NOT_VERIFIABLE{background:#eceff1;border:1px solid #607d8b}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{font-size:.85em;word-break:break-all}
+footer{color:#555;font-size:.85rem;margin-top:2rem}
+</style>
+</head>
+<body>
+<h1>CMC Preflight — Market Brief</h1>
+<p><em>Generated 2026-12-08T23:55:28.297087+00:00 by cmc-brief.</em></p>
+<div class="banner live">Live data fetched from the CoinMarketCap Pro API (see Evidence).</div>
+<h2>Market regime</h2>
+<ul>
+<li>Global: total market cap $1,717,146,094,136, BTC dominance 55.3%</li>
+<li>Fear &amp; Greed: 3 (Extreme fear)</li>
+</ul>
+<h2>Notable moves (top 10 anomalies)</h2>
+<table><tr><th>Receipt</th><th>Asset</th><th>Rule</th><th>Score</th><th>Evidence</th></tr>
+<tr><td><code>A-001</code></td><td><strong>ENA</strong> (Ethena)</td><td><code>price_move_24h</code><br>price_move_24h: |robust z| &gt;= 3.0 (z=+11.69, score = max|z| + 0.5 x 1 agreeing measure(s))</td><td>12.2</td><td>24h change +23.99% — robust z +11.7 vs top-100 universe (median/MAD); also momentum_1h z=-3.5<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+<tr><td><code>A-002</code></td><td><strong>STRK</strong> (Starknet)</td><td><code>trend_move_7d</code><br>trend_move_7d: |robust z| &gt;= 3.0 (z=+9.90, score = max|z| + 0.5 x 1 agreeing measure(s))</td><td>10.4</td><td>7d change +77.79% — robust z +9.9 vs top-100 universe (median/MAD); also price_move_24h z=-4.0<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+<tr><td><code>A-003</code></td><td><strong>BSV</strong> (Bitcoin SV)</td><td><code>price_move_24h</code><br>price_move_24h: |robust z| &gt;= 3.0 (z=+6.68, score = max|z| + 0.5 x 1 agreeing measure(s))</td><td>7.2</td><td>24h change +13.62% — robust z +6.7 vs top-100 universe (median/MAD); also momentum_1h z=+4.5<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+<tr><td><code>A-004</code></td><td><strong>ALGO</strong> (Algorand)</td><td><code>price_move_24h</code><br>price_move_24h: |robust z| &gt;= 3.0 (z=-6.01, score = max|z| + 0.5 x 2 agreeing measure(s))</td><td>7.0</td><td>24h change -12.70% — robust z -6.0 vs top-100 universe (median/MAD); also momentum_1h z=-4.0, trend_move_7d z=+3.7<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+<tr><td><code>A-005</code></td><td><strong>PIEVERSE</strong> (Pieverse)</td><td><code>trend_move_7d</code><br>trend_move_7d: |robust z| &gt;= 3.0 (z=+6.51, score = max|z| + 0.5 x 0 agreeing measure(s))</td><td>6.5</td><td>7d change +46.58% — robust z +6.5 vs top-100 universe (median/MAD)<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+<tr><td><code>A-006</code></td><td><strong>LEO</strong> (UNUS SED LEO)</td><td><code>volume_intensity</code><br>volume_intensity: |robust z| &gt;= 3.0 (z=-5.78, score = max|z| + 0.5 x 0 agreeing measure(s))</td><td>5.8</td><td>24h volume/market-cap ratio 0.00 (vol $948,719 vs mcap $8,363,687,408) — robust z -5.8 vs top-100 universe (median/MAD)<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+<tr><td><code>A-007</code></td><td><strong>XMR</strong> (Monero)</td><td><code>price_move_24h</code><br>price_move_24h: |robust z| &gt;= 3.0 (z=+4.66, score = max|z| + 0.5 x 0 agreeing measure(s))</td><td>4.7</td><td>24h change +9.44% — robust z +4.7 vs top-100 universe (median/MAD)<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+<tr><td><code>A-008</code></td><td><strong>LIT</strong> (Lighter)</td><td><code>momentum_1h</code><br>momentum_1h: |robust z| &gt;= 3.0 (z=+4.43, score = max|z| + 0.5 x 0 agreeing measure(s))</td><td>4.4</td><td>1h change +0.95% — robust z +4.4 vs top-100 universe (median/MAD)<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+<tr><td><code>A-009</code></td><td><strong>AERO</strong> (Aero)</td><td><code>momentum_1h</code><br>momentum_1h: |robust z| &gt;= 3.0 (z=-3.78, score = max|z| + 0.5 x 0 agreeing measure(s))</td><td>3.8</td><td>1h change -1.31% — robust z -3.8 vs top-100 universe (median/MAD)<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+<tr><td><code>A-010</code></td><td><strong>M</strong> (MemeCore)</td><td><code>volume_intensity</code><br>volume_intensity: |robust z| &gt;= 3.0 (z=-3.33, score = max|z| + 0.5 x 0 agreeing measure(s))</td><td>3.3</td><td>24h volume/market-cap ratio 0.00 (vol $2,172,701 vs mcap $1,462,064,972) — robust z -3.3 vs top-100 universe (median/MAD)<br><code>GET /v1/cryptocurrency/listings/latest</code> as of <code>2026-12-08T23:54:56.996Z</code></td></tr>
+</table>
+<h2>Escalation check — aux=notice (top anomaly only, 1 credit)</h2>
+<p>Status: <code>no_notice</code> — No CMC notice on ENA (aux=notice checked).</p>
+<div class="gate HALT_RISK"><strong>Agent Gate: HALT_RISK</strong> — max position scale 0.0. Fear &amp; Greed at 3 (Extreme fear) — extreme sentiment; Fear &amp; Greed &lt;= 5: capitulation-grade fear; 8 assets with severe anomalies (per-mode severe threshold) — broad dislocation; Extreme fear combined with a severe single-asset move (per-mode fear+severe threshold). Next: pause: do not act on this brief; route to human review. Data as of 2026-12-08T23:54:56.996Z (oldest call in this brief).</div>
+<h2>Evidence — real API calls</h2>
+<table><tr><th>Endpoint</th><th>Timestamp</th><th>Credits</th><th>Elapsed</th><th>Payload sha256</th><th>Snippet</th></tr>
+<tr><td><code>GET /v1/cryptocurrency/listings/latest</code></td><td><code>2026-12-08T23:54:56.996Z</code></td><td>1</td><td>34 ms</td><td><code>f1f1e11e6b469e56…</code></td><td><code>[{&quot;id&quot;: 1, &quot;name&quot;: &quot;Bitcoin&quot;, &quot;symbol&quot;: &quot;BTC&quot;, &quot;slug&quot;: &quot;bitcoin&quot;, &quot;infinite_supply&quot;: false, &quot;circulating_supply&quot;: 20119925, &quot;total_supply&quot;: 20119925, &quot;max_supply&quot;: 21000000, &quot;date_added&quot;: &quot;2010-07-13T…</code></td></tr>
+<tr><td><code>GET /v1/global-metrics/quotes/latest</code></td><td><code>2026-12-08T23:54:58.452Z</code></td><td>1</td><td>21 ms</td><td><code>42c844cdd9ce46c9…</code></td><td><code>{&quot;quote&quot;: {&quot;USD&quot;: {&quot;total_market_cap&quot;: 1717146094136.0195, &quot;total_volume_24h&quot;: 64411940074.26, &quot;total_volume_24h_reported&quot;: 496150059488.61, &quot;altcoin_volume_24h&quot;: 36659242706.41279, &quot;altcoin_volume_24…</code></td></tr>
+<tr><td><code>GET /v3/fear-and-greed/latest</code></td><td><code>2026-12-08T23:54:59.694Z</code></td><td>1</td><td>5 ms</td><td><code>0f32d82f60e107e7…</code></td><td><code>{&quot;value&quot;: 3, &quot;update_time&quot;: &quot;2026-12-08T23:53:10.742Z&quot;, &quot;value_classification&quot;: &quot;Extreme fear&quot;}…</code></td></tr>
+<tr><td><code>GET /v2/cryptocurrency/info</code></td><td><code>2026-12-08T23:55:16.849Z</code></td><td>1</td><td>8 ms</td><td><code>73ce62a01e80a20c…</code></td><td><code>{&quot;id&quot;: 30171, &quot;name&quot;: &quot;Ethena&quot;, &quot;symbol&quot;: &quot;ENA&quot;, &quot;category&quot;: &quot;token&quot;, &quot;slug&quot;: &quot;ethena&quot;, &quot;subreddit&quot;: &quot;&quot;, &quot;notice&quot;: &quot;&quot;, &quot;tag-names&quot;: [&quot;DeFi&quot;, &quot;Ethereum Ecosystem&quot;, &quot;YZi Labs Portfolio&quot;, &quot;OKX Ventures P…</code></td></tr>
+</table>
+<footer>Not financial advice. Scoring: robust z-score (median/MAD) per measure across the snapshot universe, flag at |z| ≥ 3, score = max|z| + 0.5 per additional agreeing measure; universes under 8 assets use documented legacy absolute thresholds (see detect.py). Anomaly receipts (A-001…) link each flag to the listings response that produced it.</footer>
+</body>
+</html>

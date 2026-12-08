@@ -1,0 +1,13 @@
+.env
+*.key
+__pycache__/
+*.egg-info/
+dist/
+build/
+out/
+.venv/
+*.pyc
+# Internal working files — not part of the public submission repo
+council/
+WORKLOG.md
+X_POST_DRAFTS.md
